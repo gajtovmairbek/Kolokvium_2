@@ -4,6 +4,7 @@ using System.ComponentModel;
 using System.Data;
 using System.Drawing;
 using System.Linq;
+using System.Runtime.InteropServices;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
@@ -14,7 +15,6 @@ namespace Kolokvium_2
     {
         string name;
         string number;
-        string[] contacts;
 
         public FormMain()
         {
@@ -35,7 +35,8 @@ namespace Kolokvium_2
                 MessageBox.Show("Введите имя и телефон");
                 return;
             }
-
+            string contact = $"{name}-{number}";
+            listBoxAllNumbers.Items.Add(contact);
             textBoxName.Clear();
             textBoxNumber.Clear(); 
 
@@ -49,6 +50,25 @@ namespace Kolokvium_2
         private void textBoxNumber_TextChanged(object sender, EventArgs e)
         {
 
+        }
+
+        private void buttonDelete_Click(object sender, EventArgs e)
+        {
+            if (listBoxAllNumbers.SelectedItem == null)
+                MessageBox.Show("Выберите элемент который хотите удалить");
+            listBoxAllNumbers.Items.Remove(listBoxAllNumbers.SelectedItem);
+        }
+
+        private void очиститьToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            listBoxAllNumbers.Items.Clear();
+        }
+
+        private void buttonFind_Click(object sender, EventArgs e)
+        {
+            string poisk = buttonFind.Text;
+            if (string.IsNullOrWhiteSpace(poisk))
+                MessageBox.Show("Введите имя для поиска");
         }
     }
 }
