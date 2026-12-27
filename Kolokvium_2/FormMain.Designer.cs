@@ -38,11 +38,12 @@
             this.textBoxNumber = new System.Windows.Forms.TextBox();
             this.buttonAdd = new System.Windows.Forms.Button();
             this.listBoxAllNumbers = new System.Windows.Forms.ListBox();
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.textBoxFind = new System.Windows.Forms.TextBox();
             this.labelFind = new System.Windows.Forms.Label();
             this.buttonFind = new System.Windows.Forms.Button();
             this.buttonReset = new System.Windows.Forms.Button();
             this.buttonDelete = new System.Windows.Forms.Button();
+            this.оПрограммеToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStrip1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -70,12 +71,14 @@
             // очиститьToolStripMenuItem
             // 
             this.очиститьToolStripMenuItem.Name = "очиститьToolStripMenuItem";
-            this.очиститьToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.очиститьToolStripMenuItem.Size = new System.Drawing.Size(126, 22);
             this.очиститьToolStripMenuItem.Text = "Очистить";
             this.очиститьToolStripMenuItem.Click += new System.EventHandler(this.очиститьToolStripMenuItem_Click);
             // 
             // справкаToolStripMenuItem
             // 
+            this.справкаToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.оПрограммеToolStripMenuItem});
             this.справкаToolStripMenuItem.Name = "справкаToolStripMenuItem";
             this.справкаToolStripMenuItem.Size = new System.Drawing.Size(65, 20);
             this.справкаToolStripMenuItem.Text = "Справка";
@@ -83,7 +86,7 @@
             // textBoxName
             // 
             this.textBoxName.Location = new System.Drawing.Point(9, 66);
-            this.textBoxName.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.textBoxName.Margin = new System.Windows.Forms.Padding(2);
             this.textBoxName.Name = "textBoxName";
             this.textBoxName.Size = new System.Drawing.Size(120, 20);
             this.textBoxName.TabIndex = 1;
@@ -112,7 +115,7 @@
             // textBoxNumber
             // 
             this.textBoxNumber.Location = new System.Drawing.Point(144, 66);
-            this.textBoxNumber.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.textBoxNumber.Margin = new System.Windows.Forms.Padding(2);
             this.textBoxNumber.Name = "textBoxNumber";
             this.textBoxNumber.Size = new System.Drawing.Size(76, 20);
             this.textBoxNumber.TabIndex = 4;
@@ -121,7 +124,7 @@
             // buttonAdd
             // 
             this.buttonAdd.Location = new System.Drawing.Point(224, 63);
-            this.buttonAdd.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.buttonAdd.Margin = new System.Windows.Forms.Padding(2);
             this.buttonAdd.Name = "buttonAdd";
             this.buttonAdd.Size = new System.Drawing.Size(68, 24);
             this.buttonAdd.TabIndex = 5;
@@ -133,19 +136,19 @@
             // 
             this.listBoxAllNumbers.FormattingEnabled = true;
             this.listBoxAllNumbers.Location = new System.Drawing.Point(9, 140);
-            this.listBoxAllNumbers.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.listBoxAllNumbers.Margin = new System.Windows.Forms.Padding(2);
             this.listBoxAllNumbers.Name = "listBoxAllNumbers";
             this.listBoxAllNumbers.Size = new System.Drawing.Size(318, 160);
             this.listBoxAllNumbers.TabIndex = 6;
             this.listBoxAllNumbers.SelectedIndexChanged += new System.EventHandler(this.listBoxAllNumbers_SelectedIndexChanged);
             // 
-            // textBox1
+            // textBoxFind
             // 
-            this.textBox1.Location = new System.Drawing.Point(9, 117);
-            this.textBox1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(120, 20);
-            this.textBox1.TabIndex = 7;
+            this.textBoxFind.Location = new System.Drawing.Point(9, 117);
+            this.textBoxFind.Margin = new System.Windows.Forms.Padding(2);
+            this.textBoxFind.Name = "textBoxFind";
+            this.textBoxFind.Size = new System.Drawing.Size(120, 20);
+            this.textBoxFind.TabIndex = 7;
             // 
             // labelFind
             // 
@@ -160,7 +163,7 @@
             // buttonFind
             // 
             this.buttonFind.Location = new System.Drawing.Point(144, 117);
-            this.buttonFind.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.buttonFind.Margin = new System.Windows.Forms.Padding(2);
             this.buttonFind.Name = "buttonFind";
             this.buttonFind.Size = new System.Drawing.Size(56, 19);
             this.buttonFind.TabIndex = 9;
@@ -171,7 +174,7 @@
             // buttonReset
             // 
             this.buttonReset.Location = new System.Drawing.Point(205, 116);
-            this.buttonReset.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.buttonReset.Margin = new System.Windows.Forms.Padding(2);
             this.buttonReset.Name = "buttonReset";
             this.buttonReset.Size = new System.Drawing.Size(102, 19);
             this.buttonReset.TabIndex = 10;
@@ -181,13 +184,20 @@
             // buttonDelete
             // 
             this.buttonDelete.Location = new System.Drawing.Point(331, 140);
-            this.buttonDelete.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.buttonDelete.Margin = new System.Windows.Forms.Padding(2);
             this.buttonDelete.Name = "buttonDelete";
             this.buttonDelete.Size = new System.Drawing.Size(67, 26);
             this.buttonDelete.TabIndex = 11;
             this.buttonDelete.Text = "Удалить";
             this.buttonDelete.UseVisualStyleBackColor = true;
             this.buttonDelete.Click += new System.EventHandler(this.buttonDelete_Click);
+            // 
+            // оПрограммеToolStripMenuItem
+            // 
+            this.оПрограммеToolStripMenuItem.Name = "оПрограммеToolStripMenuItem";
+            this.оПрограммеToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.оПрограммеToolStripMenuItem.Text = "О программе";
+            this.оПрограммеToolStripMenuItem.Click += new System.EventHandler(this.оПрограммеToolStripMenuItem_Click);
             // 
             // FormMain
             // 
@@ -198,7 +208,7 @@
             this.Controls.Add(this.buttonReset);
             this.Controls.Add(this.buttonFind);
             this.Controls.Add(this.labelFind);
-            this.Controls.Add(this.textBox1);
+            this.Controls.Add(this.textBoxFind);
             this.Controls.Add(this.listBoxAllNumbers);
             this.Controls.Add(this.buttonAdd);
             this.Controls.Add(this.textBoxNumber);
@@ -207,7 +217,7 @@
             this.Controls.Add(this.textBoxName);
             this.Controls.Add(this.menuStrip1);
             this.MainMenuStrip = this.menuStrip1;
-            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.Margin = new System.Windows.Forms.Padding(2);
             this.Name = "FormMain";
             this.Text = "Телефонный справочник";
             this.menuStrip1.ResumeLayout(false);
@@ -229,11 +239,12 @@
         private System.Windows.Forms.Button buttonAdd;
         private System.Windows.Forms.ToolStripMenuItem справкаToolStripMenuItem;
         private System.Windows.Forms.ListBox listBoxAllNumbers;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.TextBox textBoxFind;
         private System.Windows.Forms.Label labelFind;
         private System.Windows.Forms.Button buttonFind;
         private System.Windows.Forms.Button buttonReset;
         private System.Windows.Forms.Button buttonDelete;
+        private System.Windows.Forms.ToolStripMenuItem оПрограммеToolStripMenuItem;
     }
 }
 

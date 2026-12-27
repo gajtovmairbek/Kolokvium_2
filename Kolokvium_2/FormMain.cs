@@ -56,6 +56,11 @@ namespace Kolokvium_2
         {
             if (listBoxAllNumbers.SelectedItem == null)
                 MessageBox.Show("Выберите элемент который хотите удалить");
+            var result = MessageBox.Show("Удалить выбранный элемент?", "Подтверждение", MessageBoxButtons.YesNo);
+
+            if (result != DialogResult.Yes)
+                return;
+
             listBoxAllNumbers.Items.Remove(listBoxAllNumbers.SelectedItem);
         }
 
@@ -70,5 +75,17 @@ namespace Kolokvium_2
             if (string.IsNullOrWhiteSpace(poisk))
                 MessageBox.Show("Введите имя для поиска");
         }
-    }
+
+        private void labelCount_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void оПрограммеToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show("Телефонный справочник\n" +
+            "Позволяет добавлять, искать и удалять контакты.\n" +
+            "Разработчик: Гайтов Маирбек\n");
+        }
+    }   
 }
